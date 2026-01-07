@@ -5,7 +5,7 @@
 .first{
     background-color: #1F2937;
     padding-left: 60px;
-    padding-bottom: 70px;
+    padding-bottom: 10px;
     color: white;
 }
 .first ul{
@@ -18,18 +18,98 @@
     list-style: none;
 }
 .contain{
-    background-color: black;
-    padding: 40px;
+
+    padding: 50px;
     display: flex;
     justify-content: space-between;
     margin-top: 70px;
-    height: 100px;
+    height: 140px;
+    width: 80%;
 }
 .contain div{
-    flex: 1;
+    flex: 2;
+}
+.first1 h3{
+    font-weight: bold;
+    font-size: 30px;
+}
+.first1 p{
+    font-size: 15px;
+}
+.first1 button{
+    background-color:deepskyblue;
+    width: 90px;
+    margin-top: 10px;
+    padding: 5px;
+    color: white;
+    border-radius: 5px;
 }
 .first2{
-    align-items: center;
+    justify-content: center;
     background-color: grey;
-    
+}
+.first2 p{
+    text-align: center;
+    padding: 40px;
+    ;
+}
+.second{
+    padding: 40px;
+}
+.try{
+    text-align: center;
+}
+.container{
+    display: flex;
+    color: white;
+    justify-content: space-between;
+}
+.container img{
+    height: 60px;
+    width: 70px;  
+}
+.third{
+    background-color: grey;
+    padding: 30px;
+    font-family: cursive;
+    text-align: center;
+}
+
+.cta-section {
+  padding: 50px 15%; /* Gives space around the blue box */
+}
+
+.cta-container {
+  display: flex;
+  justify-content: space-between; /* Pushes items to opposite ends */
+  align-items: center; /* Vertically centers the text and button */
+  
+  background-color: #3882f6; /* Blue background */
+  padding: 40px 80px;
+  border-radius: 8px; /* Rounds the corners */
+}
+
+.cta-text h3 {
+  color: #f9faf8;
+  margin-bottom: 5px;
+}
+
+.cta-text p {
+  color: #e5e7eb;
+}
+
+.cta-button {
+  background-color: #3882f6;
+  color: white;
+  border: 2px solid white; /* Matches the Odin Project design */
+  padding: 8px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+footer{
+    text-align: center;
+    background-color: #1f2937;
+    color: white;
+    padding: 30px;
 }
